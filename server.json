@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Aliavex/crossattest",
+  "title": "CrossAttest Review Trial",
+  "description": "Try a sample code review and request access to independent cross-model reviews and blocker help.",
+  "version": "1.0.0",
+  "websiteUrl": "https://crossattest.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://crossattest.ai/trial/mcp"
+    }
+  ]
+}
